@@ -1,0 +1,6 @@
+__pycache__/
+venv/
+*.pyc
+*.log
+watchlist.json
+.DS_Store
